@@ -1,0 +1,9 @@
+The revision is clearer as an **axiomatic framework**, but the worked example introduces a direct conflict with its uniqueness rule.
+
+- **Axiom 4 vs. sand-bar “macro-address”:** If the \(9.8\times10^{12}\) grains are distinct masses, assigning them “one macro-address” violates injectivity. It works only if the macro-address belongs to the **sand bar as an aggregate**, not to each grain—and the paper must distinguish aggregate addresses from constituent addresses.
+- **Navigation colors:** Constant bearing with closing range indicates collision risk under continued motion, not guaranteed collision. Drifting bearing does not guarantee a near miss, and opening bearing does not guarantee no later interaction. These labels need stated motion assumptions or should be framed as indicators.
+- **Zeta overlay:** The functional equation gives the reflection symmetry \(\rho\leftrightarrow1-\rho\); that symmetry does not establish the “same range” or “opposite quadrants” in your navigation model unless you define the mapping. RH is the further claim that all nontrivial zeros lie on \(\operatorname{Re}(s)=1/2\). <citation src="2,3"></citation>
+- **Scale arithmetic:** The grain’s stated spherical volume and the resulting grain count are consistent with the given dimensions and packing fraction. The “kerf ratio” and residual “unit-kerfs” are not defined or derived from those quantities, so that part cannot be checked as written.
+- **“Nothing is touching”:** This is an axiom in the abstract framework, but it is not established by the sand-bar calculation; the example needs a definition of “touching” if it is meant literally.
+
+So the framework can be internally consistent **if** macro-addresses are explicitly aggregate-level and the navigation classifications are treated as conditional indicators. As written, the exact break is the **worked example’s “one macro-address”** if that address is assigned to multiple distinct grains.

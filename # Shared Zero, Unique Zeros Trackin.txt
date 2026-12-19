@@ -1,0 +1,63 @@
+# Shared Zero, Unique Zeros: Tracking Mass by Address
+**Chart Plotter Math**
+
+> *Finite cycle. Counting infinite. Shared zero, unique zeros.*
+
+## Overview
+An axiomatic framework for tracking mass and position using operational navigation primitives rather than treating zero as an empty quantity. Zero serves as an active placemark—both as a universal system clock ($Z_s$) and as a mass-anchored local origin ($Z_u(m)$).
+
+---
+
+## Core Axioms (1–6)
+
+1. **Zero is a placemark, not nothing.**  
+   Midnight is $12$ and $0$. North is $0^\circ$. Polaris stays, other stars circle and return to bearing. A nothing cannot pin a location, hold a bearing, or be returned to. Zero does all three.
+
+2. **Shared zero ($Z_s$).**  
+   One system clock, one second per second universally, one bell for all. Not divided by use. No matter how many use the clock, it still works.
+
+3. **Unique zero ($Z_u(m)$).**  
+   Each mass $m$ is its own zero. Local ground, local birthday, point in time in a field. Mass is the zero. Identity and place are the same pin; you cannot set a location without an identity.
+
+4. **Address ($A(m,t)$).**  
+   $$A(m,t) = \big(Z_u(m),\ \text{bearing},\ \text{quadrant},\ \text{offset from } Z_s,\ \text{range},\ \text{return count}\big)$$
+   at shared time $t$. Each mass has its own bearing. Addresses are unique (**injectivity axiom**):
+   $$A(m_1, t) = A(m_2, t) \implies m_1 = m_2$$
+   Nothing is touching. Location provides the field; identity is address plus count. Address is both measured location and named identity, designated as a potential threat or not.
+
+5. **Finite cycle, counting infinite.**  
+   Shared $360^\circ$ repeating cycle closes. Uncountable mass inside, nothing touching. Split in $1/2$, you get two more unique zeros. Unique zeros multiply; the shared clock does not split.
+
+6. **Navigation.**  
+   Select any target, hold that track, any point. Lock it in the sphere, it repeats. Inside inner circle, outside off the circle locked in orbit, surfaces marked, each place a target. Choose start and ending location; arrival closes the two. Quadrant separates sides.
+   * **Red:** Constant bearing, range closing $\rightarrow$ **Collision**
+   * **Yellow:** Bearing drifting $\rightarrow$ **Near miss**
+   * **Blue:** Bearing opening $\rightarrow$ **No interaction**
+   
+   Not all targets are dangerous. Only close the selected path at the selected place; other masses not on that path or crossing do not count. Tracking does not prevent collision—only a change in course avoids the hit. Without radar, visualize the paths.
+
+---
+
+## Overlays (Not Forced by Axioms 1–6)
+
+7. **Applications & Mappings.**  
+   * **Hydrogen Budget:** Derived elements are the same hydrogen mass re-addressed and re-counted, with different $Z_u$ and a different return structure. Internal atomic decay is a finite clock and finite count sharing an infinite larger frame.
+   * **Zeta Reading:** The critical line is a shared bearing. An on-line zero is **Red** (constant bearing). An off-line mirror pair ($\rho,\ 1-\rho$) is **Yellow** (opposite quadrants, same range). This classifies trajectories without assuming the Riemann Hypothesis (RH); RH enters only as the further claim that **Yellow** is impossible.
+
+---
+
+## Break Condition
+
+8. **Failure Criterion.**  
+   This framework fails if and only if two distinct masses are forced to share one address at one shared time, violating **Axiom 4**.
+
+---
+
+## Worked Scale Example: Grain to Sand Bar
+
+Demonstrating address preservation and macro-grouping from micro-scale particles to a navigational hazard:
+
+| Level | Dimensions / Parameters | Count & Accounting | Chart Plotter Status |
+| :--- | :--- | :--- | :--- |
+| **Single Grain** | $0.5\text{ mm}$ diameter ($0.0005\text{ m}$)<br>Volume: $6.54 \times 10^{-11}\ \text{m}^3$ | $1$ unique zero $Z_u(m)$<br>Kerf ratio: $0.0472$ per grain | Individual micro-address; nothing touching |
+| **Sand Bar** | $100\text{ m} \times 10\text{ m} \times 1\text{ m} = 1,000\ \text{m}^3$<br>Packing fraction: $0.64$ | $N = \frac{1000 \times 0.64}{6.54 \times 10^{-11}} \approx 9.8 \times 10^{12}\text{ grains}$<br>Mass: $\approx 1.70 \times 10^6\text{ kg}$ quartz<br>Residual kerf: $N \times 0.0472 \approx 4.62 \times 10^{11}\text{ unit-kerfs}$ | **Saturation:** Proximity locks $9.8\text{ trillion}$ unique zeros into one macro-address (**Red hazard**) |
